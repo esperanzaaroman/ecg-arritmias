@@ -1,0 +1,5 @@
+# Los CSV pesan más de lo que GitHub acepta: cada quien los descarga de Kaggle
+data/*.csv
+# Archivos temporales de Jupyter y Python
+.ipynb_checkpoints/
+__pycache__/
