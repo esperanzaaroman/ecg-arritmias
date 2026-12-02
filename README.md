@@ -1,7 +1,5 @@
 # Detección de arritmias en latidos de ECG
 
-Proyecto final (E3) · Análisis y diseño de algoritmos avanzados (Gpo 601) · Tec de Monterrey
-
 Clasificamos latidos del dataset MIT-BIH Arrhythmia en 5 clases (N, S, V, F, Q)
 y comparamos un **árbol de decisión** contra una **red neuronal (MLP)** usando el **F1 macro**.
 
