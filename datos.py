@@ -21,9 +21,21 @@ def cargar_datos(carpeta=CARPETA_DATOS):
     carpeta = Path(carpeta)
     train = pd.read_csv(carpeta / "mitbih_train.csv", header=None)
     test = pd.read_csv(carpeta / "mitbih_test.csv", header=None)
+    ruta_train = carpeta / "mitbih_train.csv"
+    ruta_test = carpeta / "mitbih_test.csv"
+
+    if not ruta_train.exists() or not ruta_test.exists():
+        raise FileNotFoundError(
+            "No se encontraron mitbih_train.csv y mitbih_test.csv en la carpeta 'data/'.\n"
+            "Descárgalos de https://www.kaggle.com/shayanfazeli/heartbeat y cópialos en data/."
+        )
+
+    train = pd.read_csv(ruta_train, header=None)
+    test = pd.read_csv(ruta_test, header=None)
 
     X_train = train.iloc[:, :187].values           # todas las filas, columnas 0-186
     y_train = train.iloc[:, 187].astype(int).values  # todas las filas, columna 187
     X_test = test.iloc[:, :187].values
     y_test = test.iloc[:, 187].astype(int).values
     return X_train, X_test, y_train, y_test
+
