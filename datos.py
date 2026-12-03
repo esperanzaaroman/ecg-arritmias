@@ -19,8 +19,6 @@ CARPETA_DATOS = Path(__file__).resolve().parent / "data"
 def cargar_datos(carpeta=CARPETA_DATOS):
     """Regresa X_train, X_test, y_train, y_test listos para sklearn."""
     carpeta = Path(carpeta)
-    train = pd.read_csv(carpeta / "mitbih_train.csv", header=None)
-    test = pd.read_csv(carpeta / "mitbih_test.csv", header=None)
     ruta_train = carpeta / "mitbih_train.csv"
     ruta_test = carpeta / "mitbih_test.csv"
 

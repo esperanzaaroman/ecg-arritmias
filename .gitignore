@@ -3,3 +3,4 @@ data/*.csv
 # Archivos temporales de Jupyter y Python
 .ipynb_checkpoints/
 __pycache__/
+.claude
